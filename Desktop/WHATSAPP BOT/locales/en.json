@@ -1,0 +1,50 @@
+{
+  "api": {
+    "success": "Success",
+    "error": "Error",
+    "not_found": "Not found",
+    "validation_error": "Validation error",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Forbidden",
+    "internal_error": "Internal server error"
+  },
+  "drone": {
+    "query_created": "Drone survey query created successfully",
+    "query_updated": "Drone survey query updated successfully",
+    "query_deleted": "Drone survey query deleted successfully",
+    "query_not_found": "Drone survey query not found",
+    "status_updated": "Query status updated successfully",
+    "invalid_status": "Invalid status transition"
+  },
+  "infection": {
+    "query_created": "Infection detection query created successfully",
+    "query_updated": "Infection detection query updated successfully",
+    "query_deleted": "Infection detection query deleted successfully",
+    "query_not_found": "Infection detection query not found",
+    "analysis_completed": "Analysis completed successfully",
+    "analysis_failed": "Analysis failed"
+  },
+  "session": {
+    "created": "Session created successfully",
+    "updated": "Session updated successfully",
+    "deleted": "Session deleted successfully",
+    "not_found": "Session not found",
+    "expired": "Session has expired"
+  },
+  "upload": {
+    "success": "File uploaded successfully",
+    "failed": "File upload failed",
+    "invalid_type": "Invalid file type",
+    "too_large": "File too large",
+    "not_found": "File not found"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid_phone": "Invalid phone number format",
+    "invalid_email": "Invalid email format",
+    "min_length": "Minimum length is {{min}} characters",
+    "max_length": "Maximum length is {{max}} characters",
+    "invalid_number": "Must be a valid number",
+    "invalid_date": "Must be a valid date"
+  }
+}
