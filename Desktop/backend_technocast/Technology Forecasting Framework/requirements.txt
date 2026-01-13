@@ -1,0 +1,15 @@
+langgraph>=0.2.43
+langchain-core>=0.2.33
+langchain-google-genai>=2.0.4
+requests>=2.32.3
+feedparser>=6.0.11
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+tqdm>=4.66.4
+streamlit>=1.39.0
+yfinance
+google-generativeai
+numpy
+scipy
+networkx
+matplotlib

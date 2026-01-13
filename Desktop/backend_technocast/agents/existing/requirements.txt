@@ -1,0 +1,9 @@
+
+# langgraph
+# langchain
+# langchain-openai
+# tavily-python
+# pydantic
+# python-dotenv
+# langchain-google-genai
+google-generativeai
